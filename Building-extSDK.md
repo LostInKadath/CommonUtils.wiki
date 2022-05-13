@@ -27,7 +27,7 @@ Run the script. You will get four new folders:
 * `.build-Win32` and `.build-x64` -- temporary folders,
 * `Win32` and `x64` -- target folders.
 
-Now you can link `googletest` in your _CMakeLists.txt_ like that:
+Now you can link with `googletest` in your _CMakeLists.txt_ like that:
 ```
 math(EXPR TARGET_X64 "(${CMAKE_SIZEOF_VOID_P} * 8) / 64")
 #set(TARGET_ARCH $<IF:${TARGET_X64},x64,Win32>)				# WTF? Why isn't this working?
@@ -57,4 +57,10 @@ Run two scripts from `boost` directory:
 .\b2
 ```
 
-Now you can use `boost` folder as _additional include directory_ and `boost\stage\lib` as _Additional library directory_.
+Now you can use `boost` folder as _Additional include directory_ and `boost\stage\lib` as _Additional library directory_.
+
+Also you can link with `boost` in _CMakeLists.txt_:
+```
+target_include_directories(... ${Boost_INCLUDE_DIRS})
+target_link_libraries(... ${Boost_LIBRARIES})
+```
