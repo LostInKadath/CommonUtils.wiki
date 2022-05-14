@@ -46,3 +46,13 @@ message(STATUS "Using GTest ${GTest_VERSION}")
 ...
 target_link_libraries(... GTest::gmock_main)
 ```
+
+# boost
+Clone the repo:
+`git clone --recursive https://github.com/boostorg/boost.git`
+
+Run two scripts from `boost` directory:
+```
+.\bootstrap.bat
+.\b2
+```
