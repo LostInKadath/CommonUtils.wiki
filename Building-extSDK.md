@@ -46,21 +46,3 @@ message(STATUS "Using GTest ${GTest_VERSION}")
 ...
 target_link_libraries(... GTest::gmock_main)
 ```
-
-# boost
-Clone the repo:
-`git clone --recursive https://github.com/boostorg/boost.git`
-
-Run two scripts from `boost` directory:
-```
-.\bootstrap.bat
-.\b2
-```
-
-Now you can use `boost` folder as _Additional include directory_ and `boost\stage\lib` as _Additional library directory_.
-
-Also you can link with `boost` in _CMakeLists.txt_:
-```
-target_include_directories(... ${Boost_INCLUDE_DIRS})
-target_link_libraries(... ${Boost_LIBRARIES})
-```
