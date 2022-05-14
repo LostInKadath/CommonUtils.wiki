@@ -1,4 +1,3 @@
-# googletest
 Clone the repo:
 `git clone --recursive https://github.com/google/googletest.git`
 
